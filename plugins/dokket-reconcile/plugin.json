@@ -1,0 +1,19 @@
+{
+  "name": "dokket-reconcile",
+  "version": "1.0.0",
+  "description": "Reconcile bank statements against QuickBooks from Claude or Codex. Requires a Cinergent organization with Dokket Reconcile.",
+  "author": {
+    "name": "Cinergent",
+    "url": "https://cinergent.io"
+  },
+  "homepage": "https://app.cinergent.io/plugins/dokket-reconcile",
+  "keywords": [
+    "accounting",
+    "reconciliation",
+    "quickbooks",
+    "bank statements"
+  ],
+  "skills": "./skills",
+  "commands": "./commands",
+  "mcpServers": "./mcp.json"
+}

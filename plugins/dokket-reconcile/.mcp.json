@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cinergent-dokket-reconcile": {
+      "type": "http",
+      "url": "https://mcp.cinergent.io/dokket-reconcile/mcp"
+    }
+  }
+}

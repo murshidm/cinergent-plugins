@@ -1,0 +1,18 @@
+{
+  "name": "cinergent",
+  "owner": {
+    "name": "Cinergent",
+    "url": "https://app.cinergent.io"
+  },
+  "metadata": {
+    "description": "Cinergent workflow plugins for Claude and Codex. Each needs a Cinergent sign-in."
+  },
+  "plugins": [
+    {
+      "name": "dokket-reconcile",
+      "description": "Reconcile bank statements against QuickBooks from Claude or Codex. Requires a Cinergent organization with Dokket Reconcile.",
+      "version": "1.0.0",
+      "source": "./plugins/dokket-reconcile"
+    }
+  ]
+}

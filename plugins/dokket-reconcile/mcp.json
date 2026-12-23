@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cinergent-dokket-reconcile": {
+      "transport": "streamable-http",
+      "url": "https://mcp.cinergent.io/dokket-reconcile/mcp"
+    }
+  }
+}
