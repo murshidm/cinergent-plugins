@@ -1,7 +1,7 @@
 ---
-description: Process waiting statements, then show what still needs matching
+description: Process waiting statements and receipts, then show what still needs matching
 ---
 
-1. Follow the process-pending skill: call `list_pending`, process every waiting statement (`get_pending_item` → `save_entries` → `complete_item`, or `fail_item` with a reason), and report what you processed and anything flagged.
-2. Then call `open_lines`. Group the results by statement and show, for each line: date, amount, description and, for suggested lines, the proposed QuickBooks match with its confidence.
-3. End with the number of open lines and ask which ones the user wants to work through first.
+1. Follow the process-pending skill: call `list_pending`, process every waiting file (`get_pending_item` → `save_entries` for a statement or `save_document` for each receipt/invoice → `complete_item`, or `fail_item` with a reason), and report what you processed, which receipts matched which bank lines, and anything flagged.
+2. Then call `open_lines`. Group the results by statement and show, for each line: date, amount, description and, for suggested lines, the proposed receipt or invoice with the reason Cinergent gives.
+3. End with the number of lines still without a document and documents still without a bank line, and ask which ones the user wants to work through first.

@@ -1,8 +1,21 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "cinergent-dokket-reconcile": {
-      "transport": "streamable-http",
-      "url": "https://mcp.cinergent.io/dokket-reconcile/mcp"
+      "type": "streamable-http",
+      "url": "https://mcp.cinergent.io/dokket-reconcile/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://clerk.cinergent.io/oauth/authorize",
+            "tokenUrl": "https://clerk.cinergent.io/oauth/token",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
     }
   }
 }
