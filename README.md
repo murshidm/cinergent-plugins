@@ -1,12 +1,11 @@
 # Cinergent plugins
 
-Generated from the Cinergent monorepo on every release. Do not edit by hand.
+**Setting up Cinergent? You don't need anything from this page.** Sign in at https://app.cinergent.io/connections and follow the steps for Claude or ChatGPT.
 
-```sh
-claude plugin marketplace add murshidm/cinergent-plugins
-codex plugin marketplace add murshidm/cinergent-plugins
-```
+This repository holds the files behind Cinergent's plugins, so that apps can download them:
 
-- **Dokket Reconcile** (`dokket-reconcile` 1.2.0): Match bank statements to receipts and invoices from Claude, ChatGPT or Codex, then optionally check them against QuickBooks, Xero or other books through your own connector. Requires a Cinergent organization with Dokket Reconcile. — https://app.cinergent.io/plugins/dokket-reconcile
+- **Dokket Reconcile** 1.2.1: Match bank statements to receipts and invoices from Claude, ChatGPT or Codex, then optionally check them against QuickBooks, Xero or other books through your own connector. Requires a Cinergent organization with Dokket Reconcile.
 
-Every plugin needs a Cinergent sign-in from an organization that has the workflow.
+Using Claude Code or Codex? The commands are at https://app.cinergent.io/connections/technical.
+
+Generated on every release. Do not edit by hand.

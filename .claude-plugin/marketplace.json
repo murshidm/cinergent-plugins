@@ -11,7 +11,7 @@
     {
       "name": "dokket-reconcile",
       "description": "Match bank statements to receipts and invoices from Claude, ChatGPT or Codex, then optionally check them against QuickBooks, Xero or other books through your own connector. Requires a Cinergent organization with Dokket Reconcile.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "source": "./plugins/dokket-reconcile"
     }
   ]
