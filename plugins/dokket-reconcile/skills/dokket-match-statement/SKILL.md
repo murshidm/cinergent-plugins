@@ -1,5 +1,5 @@
 ---
-name: reconcile-statement
+name: dokket-match-statement
 description: Match a bank statement's lines to receipts, invoices and bills with the Dokket Reconcile tools. Use when the user wants to match, check or close off a bank statement, asks which receipts go with which bank lines, or what is still missing a receipt.
 ---
 
@@ -9,7 +9,7 @@ Statements, documents and matching live on Cinergent's servers. Cinergent matche
 
 ## Steps
 
-0. **Pending uploads first.** If you haven't yet in this conversation, follow the process-pending skill (`list_pending` → process → `complete_item`).
+0. **Pending uploads first.** If you haven't yet in this conversation, follow the dokket-read-files skill (`list_pending` → process → `complete_item`).
 1. **Find the statement.** `list_statements` shows each statement's progress. If the user pasted CSV text in this chat, use `import_statement_csv`. Files belong in the Cinergent dashboard upload; they then show up in `list_pending`.
 2. **Review.** `get_statement`. Summarise in a short table: lines matched (with which document), suggested, without a document, and set aside; with totals for money in and money out.
 3. **Suggestions** (same amount, but another line or document had the same amount, or the description doesn't name the shop): check each against the document. Confirm with `confirm_match` when the amount, date and name make it clear; otherwise ask the user. Turn wrong ones down with `reject_match` (they won't be suggested again).
@@ -21,7 +21,7 @@ Statements, documents and matching live on Cinergent's servers. Cinergent matche
 5. **Lines that need no document** (bank charges, interest, transfers between the organization's own accounts, salary, loan repayments): `set_line_status` with `ignored` and a short note, when it is clearly so or the user agrees.
 6. **Documents without a bank line**: paid in cash or personally → `set_document_status` with `ignored` and a note; otherwise they are probably on a statement not uploaded yet, so say which period is missing.
 7. **What's left** is the real finding: bank lines with no receipt or invoice (ask the user for them) and documents with no bank line. `open_lines` gives the overall picture across statements.
-8. **Optional last step:** if the user wants to check the result against their books (QuickBooks, Xero or another system), continue with the check-books skill.
+8. **Optional last step:** if the user wants to check the result against their books (QuickBooks, Xero or another system), continue with the dokket-check-books skill.
 
 ## Notes
 

@@ -1,5 +1,5 @@
 ---
-name: check-books
+name: dokket-check-books
 description: Optional last step of Dokket Reconcile. Use when the user wants a bank statement, or the receipts matched to it, checked against their accounting system (QuickBooks, Xero or another), e.g. "is this in QuickBooks?", "check December against Xero", "which accounts are these coded to?".
 ---
 
@@ -7,7 +7,7 @@ description: Optional last step of Dokket Reconcile. Use when the user wants a b
 
 Cinergent has **no access** to the user's accounting system and stores no login or token for it. You fetch the data with an accounting connector the user already has in this chat (for example a QuickBooks or Xero connector in Claude or ChatGPT) and pass it to `check_books`. Cinergent only ever sees what you send.
 
-Do this after the statement's lines are matched to receipts and invoices (reconcile-statement skill). It is optional: everything else works without it.
+Do this after the statement's lines are matched to receipts and invoices (dokket-match-statement skill). It is optional: everything else works without it.
 
 ## Steps
 

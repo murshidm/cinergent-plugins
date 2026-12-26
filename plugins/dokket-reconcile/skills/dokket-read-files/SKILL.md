@@ -1,5 +1,5 @@
 ---
-name: process-pending
+name: dokket-read-files
 description: Use at the start of EVERY conversation that involves Dokket Reconcile, bank statements, receipts, invoices, reconciliation or checking against the books, before answering anything. Checks for statements and receipts uploaded to Cinergent that haven't been read yet and processes them first, so the answer uses up-to-date figures and matches.
 ---
 
@@ -22,6 +22,6 @@ Before answering the user's question:
    4. `complete_item` with a one-line summary (e.g. "BOC current a/c, Dec 2026, 42 entries, balances match" or "3 receipts: Keells, Cargills, Dialog") and the `result_ref` from the last save.
    5. If you can't read it reliably (blurred scan, wrong document, figures that won't reconcile after a careful re-read): `fail_item` with a clear reason. Don't guess.
 4. **Report what you processed and what matched.** Each save says what Cinergent matched: a receipt saved after its statement is matched straight away, and a statement saved after its receipts picks them up. Tell the user in a few lines: what you read, which receipts/invoices matched which bank lines, and how many suggestions need a look. Use `open_lines` for the overall picture.
-5. **Then answer the question they actually asked**, using the new data. For reviewing matches, continue with the reconcile-statement skill.
+5. **Then answer the question they actually asked**, using the new data. For reviewing matches, continue with the dokket-match-statement skill.
 
 Work through a large backlog a few files at a time; tell the user how many remain if you stop.
