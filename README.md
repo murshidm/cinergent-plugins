@@ -4,7 +4,7 @@
 
 This repository holds the files behind Cinergent's plugins, so that apps can download them:
 
-- **Dokket Reconcile** 1.6.0: Match bank statements to receipts and invoices from Claude, ChatGPT or Codex, then optionally check them against QuickBooks, Xero or other books through your own connector. Requires a Cinergent organization with Dokket Reconcile.
+- **Dokket Reconcile** 1.7.0: Match bank statements to receipts and invoices from Claude, ChatGPT or Codex. Requires a Cinergent organization with Dokket Reconcile.
 
 Using Claude Code or Codex? The commands are at https://app.cinergent.io/connections/technical.
 

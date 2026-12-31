@@ -17,4 +17,3 @@ Take the user from "just installed" to a first matched statement. One step at a 
 5. **Suggest what to ask next,** for example:
    - "What's waiting in Dokket Reconcile?"
    - "Which payments still need a receipt?"
-   - "Check my latest statement against QuickBooks." This is optional, and needs their own QuickBooks or Xero connector.

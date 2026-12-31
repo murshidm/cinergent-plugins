@@ -1,6 +1,6 @@
 ---
 name: dokket-read-files
-description: Use at the start of EVERY conversation that involves Dokket Reconcile, bank statements, receipts, invoices, reconciliation or checking against the books, before answering anything. Checks for statements and receipts uploaded to Cinergent that haven't been read yet and processes them first, so the answer uses up-to-date figures and matches.
+description: Use at the start of EVERY conversation that involves Dokket Reconcile, bank statements, receipts, invoices or reconciliation, before answering anything. Checks for statements and receipts uploaded to Cinergent that haven't been read yet and processes them first, so the answer uses up-to-date figures and matches.
 ---
 
 # Process waiting documents first

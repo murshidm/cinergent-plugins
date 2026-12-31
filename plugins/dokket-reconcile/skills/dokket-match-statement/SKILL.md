@@ -21,7 +21,6 @@ Statements, documents and matching live on Cinergent's servers. Cinergent matche
 5. **Lines that need no document** (bank charges, interest, transfers between the organization's own accounts, salary, loan repayments): `set_line_status` with `ignored` and a short note, when it is clearly so or the user agrees.
 6. **Documents without a bank line**: paid in cash or personally → `set_document_status` with `ignored` and a note; otherwise they are probably on a statement not uploaded yet, so say which period is missing.
 7. **What's left** is the real finding: bank lines with no receipt or invoice (ask the user for them) and documents with no bank line. `open_lines` gives the overall picture across statements.
-8. **Optional last step:** if the user wants to check the result against their books (QuickBooks, Xero or another system), continue with the dokket-check-books skill.
 
 ## Notes
 
